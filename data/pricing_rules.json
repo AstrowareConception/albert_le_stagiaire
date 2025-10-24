@@ -1,0 +1,6 @@
+{
+  "CONF-PASS": { "discount": 0.10 },
+  "CONF-TSHIRT": { "discount": 0.00 },
+  "CONF-MUG": { "discount": 0.05 },
+  "MEETUP-TICKET": { "discount": 0.00 }
+}
